@@ -1,0 +1,7 @@
+{
+  "name": "soobify",
+  "description": "An interactive AI-powered mind map SaaS for generating and managing marketing content directly on a visual canvas.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
